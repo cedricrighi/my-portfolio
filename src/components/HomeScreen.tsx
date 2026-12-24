@@ -2,6 +2,7 @@ import { Link } from "react-scroll";
 import "../styles/HomeScreen.css";
 import AboutMySelf from "./AboutMe";
 import Contact from "./Contact";
+import Experience from "./Experience";
 import Projects from "./Projects";
 import TechnosFav from "./TechnosFav";
 import { useTheme } from "../contexts/themeContext";
@@ -16,8 +17,8 @@ export default function HomeScreen() {
 					Bonjour, je suis <span className="cedric-gradient">Cédric</span> 👋🏻
 				</h1>
 				<p className="description-paragraph">
-					Développeur Full Stack passionné par la création d'applications web
-					modernes
+					Apprenti développeur fullstack chez Noctalis, je crée des applications
+					web et mobiles
 				</p>
 				<div className="buttons-homescreen">
 					<a
@@ -81,6 +82,7 @@ export default function HomeScreen() {
 				</div>
 			</div>
 			<AboutMySelf />
+			<Experience />
 			<Projects />
 			<Contact />
 		</>

@@ -6,13 +6,13 @@ export default function AboutMySelf() {
 			<h2>À propos de moi</h2>
 			<div className="photo-container" />
 			<div className="presentation">
-				<h3>Développeur Web Fullstack</h3>
+				<h3>Développeur Fullstack</h3>
 				<p>
-					Après une année en licence de Mathématiques puis une autre en
-					Informatique, j'ai choisi de me spécialiser dans le développement web.
-					Cette formation pratique me permet de transformer ma curiosité pour le
-					code en compétences concrètes pour créer des applications web
-					modernes.
+					Je suis apprenti développeur chez Noctalis depuis octobre 2025, où je
+					travaille sur des applications web et mobiles. Après deux années de
+					licence en mathématiques puis en informatique, je me suis formé au
+					développement web à la Wild Code School, puis en B3 à Ynov. J'y
+					poursuis aujourd'hui en master Expert en Développement Fullstack.
 				</p>
 			</div>
 		</div>

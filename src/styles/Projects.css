@@ -25,6 +25,8 @@
 
 .project-img {
 	width: 100%;
+	aspect-ratio: 16 / 9;
+	object-fit: cover;
 }
 
 .project-description {
@@ -36,7 +38,7 @@
 }
 
 .project-title {
-	font-size: .85rem;
+	font-size: 1rem;
 }
 
 .project-description a {
@@ -66,6 +68,18 @@
 	border-radius: 5px;
 }
 
+.description-first-part {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	margin-bottom: 10px;
+}
+
+.project-text {
+	font-size: .85rem;
+	line-height: 1.4;
+}
+
 .external-link-icon {
 	width: 14px;
 }
@@ -86,7 +100,7 @@
 	.projects-container {
 		width: 80%;
 		display: grid;
-		grid-template-columns: repeat(3, 1fr);
+		grid-template-columns: repeat(2, 1fr);
 	}
 
 	.project {

@@ -47,13 +47,13 @@ export default function NavBar() {
 							xmlns="http://www.w3.org/2000/svg"
 						>
 							<title>light icon</title>
-							<g clip-path="url(#clip0_1_666)">
+							<g clipPath="url(#clip0_1_666)">
 								<path
 									d="M8.00002 0.666656V1.99999M8.00002 14V15.3333M2.81335 2.81332L3.76002 3.75999M12.24 12.24L13.1867 13.1867M0.666687 7.99999H2.00002M14 7.99999H15.3334M2.81335 13.1867L3.76002 12.24M12.24 3.75999L13.1867 2.81332M11.3334 7.99999C11.3334 9.84094 9.84097 11.3333 8.00002 11.3333C6.15907 11.3333 4.66669 9.84094 4.66669 7.99999C4.66669 6.15904 6.15907 4.66666 8.00002 4.66666C9.84097 4.66666 11.3334 6.15904 11.3334 7.99999Z"
 									stroke="#FFF654"
-									stroke-width="1.6"
-									stroke-linecap="round"
-									stroke-linejoin="round"
+									strokeWidth="1.6"
+									strokeLinecap="round"
+									strokeLinejoin="round"
 								/>
 							</g>
 							<defs>

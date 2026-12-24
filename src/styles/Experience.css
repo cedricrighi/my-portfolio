@@ -1,0 +1,41 @@
+.experience-container {
+	width: 80%;
+	margin: 0 auto;
+	padding-block: 50px 60px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 30px;
+}
+
+.experience-content {
+	width: 100%;
+}
+
+.experience-date {
+	margin-top: 4px;
+	font-size: .9rem;
+	opacity: .75;
+}
+
+.missions {
+	margin-top: 30px;
+	display: grid;
+	gap: 30px 50px;
+}
+
+.mission {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.mission-text {
+	line-height: 1.5;
+}
+
+@media screen and (width > 800px) {
+	.missions {
+		grid-template-columns: repeat(2, 1fr);
+	}
+}

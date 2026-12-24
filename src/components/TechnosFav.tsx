@@ -4,11 +4,11 @@ import "../styles/TechnosFav.css";
 export default function TechnosFav() {
   const technosFav = [
     "React",
-    "Angular",
-    "Vite",
+    "Next.js",
+    "React Native",
     "TypeScript",
-    "MySQL",
-    "Express",
+    "AWS",
+    "Node.js",
   ];
   const { theme } = useTheme();
 
