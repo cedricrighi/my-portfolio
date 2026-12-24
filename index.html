@@ -7,6 +7,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Portfolio de Cédric Righi, apprenti développeur fullstack chez Noctalis : applications web et mobiles avec React, Next.js, React Native et AWS." />
     <title>Cédric Righi · Développeur fullstack</title>
+    <script>
+      // Évite un flash blanc au chargement en mode sombre.
+      try {
+        if (localStorage.getItem("theme") === "dark")
+          document.documentElement.style.backgroundColor = "#02002f";
+      } catch {}
+    </script>
   </head>
   <body>
     <div id="root"></div>

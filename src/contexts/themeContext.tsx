@@ -1,4 +1,4 @@
-import { createContext, useContext, useState } from "react";
+import { createContext, useContext, useEffect, useState } from "react";
 import type { ReactNode } from "react";
 
 interface ThemeContextProps {
@@ -8,8 +8,28 @@ interface ThemeContextProps {
 
 const ThemeContext = createContext<ThemeContextProps | undefined>(undefined);
 
+const STORAGE_KEY = "theme";
+
+// Le stockage peut être bloqué par le navigateur : dans ce cas, thème clair.
+function readSavedTheme() {
+	try {
+		return localStorage.getItem(STORAGE_KEY) !== "dark";
+	} catch {
+		return true;
+	}
+}
+
 const ThemeProvider: React.FC<{ children: ReactNode }> = ({ children }) => {
-	const [theme, setTheme] = useState<boolean>(true);
+	const [theme, setTheme] = useState<boolean>(readSavedTheme);
+
+	useEffect(() => {
+		document.documentElement.style.backgroundColor = theme ? "" : "#02002f";
+		try {
+			localStorage.setItem(STORAGE_KEY, theme ? "light" : "dark");
+		} catch {
+			// Le choix reste valable pour la visite en cours.
+		}
+	}, [theme]);
 
 	const toggleTheme = () => {
 		setTheme((prevTheme) => !prevTheme);
