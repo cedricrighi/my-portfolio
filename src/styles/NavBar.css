@@ -3,42 +3,44 @@ nav {
 	top: 0;
 	width: 100%;
 	display: flex;
-	padding: 20px;
+	padding: 12px 6%;
 	justify-content: space-between;
 	align-items: center;
 	z-index: 100;
 }
 
-nav img {
-	width: 30%;
-	cursor: pointer;
-}
-
-.nav-left-part {
-	width: 50%;
-	display: flex;
-	align-items: center;
+.nav-name {
+	font-size: 1.25rem;
+	font-weight: 800;
+	white-space: nowrap;
 }
 
 .nav-right-part {
-	width: 20%;
 	display: flex;
-	justify-content: space-between;
+	gap: 8px;
 	align-items: center;
 }
 
+.nav-button {
+	min-height: 44px;
+	padding: 0 14px;
+	border: 1px solid currentcolor;
+	border-radius: 10px;
+	background: none;
+	color: inherit;
+	font-size: .9rem;
+	font-weight: 700;
+	white-space: nowrap;
+}
+
+.nav-button-icon {
+	width: 44px;
+	padding: 0;
+	display: grid;
+	place-items: center;
+}
+
 .moon-icon {
-	cursor: pointer;
-	width: 20px;
-}
-
-.burger-icon {
-	cursor: pointer;
-	width: 25px;
-}
-
-@media screen and (width > 500px) {
-	.nav-right-part {
-		width: 80px;
-	}
+	width: 18px;
+	height: 18px;
 }

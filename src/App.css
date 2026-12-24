@@ -10,3 +10,9 @@
 button {
 	cursor: pointer;
 }
+
+a:focus-visible,
+button:focus-visible {
+	outline: 3px solid #4da3ff;
+	outline-offset: 3px;
+}

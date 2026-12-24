@@ -1,41 +1,115 @@
 .experience-container {
-	width: 80%;
+	width: min(1120px, 88%);
 	margin: 0 auto;
-	padding-block: 50px 60px;
+	padding-block: 40px 80px;
 	display: flex;
 	flex-direction: column;
-	align-items: center;
-	gap: 30px;
+	gap: 28px;
 }
 
-.experience-content {
+.experience-container h2,
+.my-projects-container h2 {
+	font-size: clamp(1.6rem, 3vw, 2.1rem);
+	line-height: 1.2;
+}
+
+.experience-lead {
+	max-width: 65ch;
+	font-size: 1.05rem;
+	line-height: 1.6;
+}
+
+.apps {
+	display: grid;
+	gap: 24px;
+}
+
+.app-card {
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+	padding: 24px;
+	border-radius: 20px;
+	color: white;
+}
+
+.app-sombre {
+	background: #1c0b45;
+}
+
+.app-riders {
+	background: #0a4a78;
+}
+
+.app-screens {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 14px;
+}
+
+.app-screens img {
 	width: 100%;
+	height: auto;
+	border-radius: 14% / 6.45%;
 }
 
-.experience-date {
-	margin-top: 4px;
-	font-size: .9rem;
-	opacity: .75;
+.app-text {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	margin-top: auto;
+}
+
+.app-text h3 {
+	font-size: 1.5rem;
+}
+
+.app-text p {
+	line-height: 1.5;
+}
+
+.app-links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin-top: 6px;
+}
+
+.app-links a {
+	padding: 10px 16px;
+	border-radius: 10px;
+	background: white;
+	color: #14213a;
+	font-weight: 700;
+	text-decoration: none;
+}
+
+.app-links a:hover {
+	background: #dcebfa;
 }
 
 .missions {
-	margin-top: 30px;
 	display: grid;
-	gap: 30px 50px;
+	gap: 32px 40px;
+	margin-top: 28px;
 }
 
 .mission {
 	display: flex;
 	flex-direction: column;
-	gap: 8px;
+	gap: 10px;
 }
 
 .mission-text {
-	line-height: 1.5;
+	line-height: 1.55;
 }
 
-@media screen and (width > 800px) {
+@media screen and (width > 760px) {
+	.apps {
+		grid-template-columns: 1fr 1fr;
+	}
+
 	.missions {
-		grid-template-columns: repeat(2, 1fr);
+		grid-template-columns: repeat(3, 1fr);
 	}
 }

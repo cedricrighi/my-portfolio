@@ -1,13 +1,14 @@
 .my-projects-container {
-	padding-block: 50px 30px;
+	padding-block: 70px;
 	display: flex;
 	flex-direction: column;
 	align-items: center;
-	gap: 40px;
+	gap: 32px;
 }
 
+.my-projects-container h2,
 .projects-container {
-	width: 100%;
+	width: min(1120px, 88%);
 	display: flex;
 	flex-direction: column;
 	gap: 30px;
@@ -15,8 +16,7 @@
 
 .project {
 	background-color: #fff;
-	width: 80%;
-	margin: 0 auto;
+	width: 100%;
 	border-radius: 10px;
 	overflow: hidden;
 	display: flex;
@@ -30,7 +30,7 @@
 }
 
 .project-description {
-	padding: .6rem;
+	padding: 18px;
 	display: flex;
 	flex-direction: column;
 	justify-content: space-between;
@@ -38,7 +38,7 @@
 }
 
 .project-title {
-	font-size: 1rem;
+	font-size: 1.25rem;
 }
 
 .project-description a {
@@ -47,7 +47,7 @@
 	display: flex;
 	align-items: center;
 	gap: 5px;
-	font-size: .9rem;
+	font-size: 1rem;
 }
 
 .project-description a:visited {
@@ -62,7 +62,7 @@
 
 .techs p {
 	padding: 3px 6px;
-	font-size: 0.7rem;
+	font-size: .85rem;
 	background-color: #d5ebff;
 	color: #005ab4;
 	border-radius: 5px;
@@ -76,8 +76,8 @@
 }
 
 .project-text {
-	font-size: .85rem;
-	line-height: 1.4;
+	font-size: 1rem;
+	line-height: 1.5;
 }
 
 .external-link-icon {
@@ -86,7 +86,6 @@
 
 @media screen and (width > 600px) {
 	.projects-container {
-		width: 80%;
 		display: grid;
 		grid-template-columns: repeat(2, 1fr);
 	}
@@ -98,7 +97,6 @@
 
 @media screen and (width > 900px) {
 	.projects-container {
-		width: 80%;
 		display: grid;
 		grid-template-columns: repeat(2, 1fr);
 	}

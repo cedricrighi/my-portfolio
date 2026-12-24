@@ -1,6 +1,6 @@
+import carFinder from "/img/carFinder.jpg";
 import desktopPolo from "/img/desktop-polo.png";
 import geocode from "/img/geocode.jpg";
-import carFinder from "/img/carFinder.jpg";
 import solarSystem from "/img/solar-system.jpg";
 import "../styles/Projects.css";
 import { useTheme } from "../contexts/themeContext";
@@ -10,7 +10,7 @@ interface Project {
 	title: string;
 	description: string;
 	techs: string[];
-	link?: string;
+	link?: { label: string; url: string };
 }
 
 const projects: Project[] = [
@@ -18,7 +18,7 @@ const projects: Project[] = [
 		image: desktopPolo,
 		title: "Desktop Polo",
 		description:
-			"App macOS qui fait rouler une voiture en bas de l'écran, masquée automatiquement en plein écran.",
+			"App macOS qui fait rouler une voiture en bas de l'écran, masquée automatiquement en plein écran. C'est elle qui roule en bas de cette page.",
 		techs: ["Swift", "AppKit", "Core Animation"],
 	},
 	{
@@ -27,6 +27,10 @@ const projects: Project[] = [
 		description:
 			"Localisation et réservation de bornes de recharge, projet à trois. J'ai pris en charge la réinitialisation de mot de passe et l'accessibilité de la connexion.",
 		techs: ["React", "TypeScript", "Express", "MySQL"],
+		link: {
+			label: "Voir le code",
+			url: "https://github.com/WildCodeSchool-2024-09/js-toulouse-geocode",
+		},
 	},
 	{
 		image: carFinder,
@@ -34,14 +38,20 @@ const projects: Project[] = [
 		description:
 			"Site de recherche de voitures, projet individuel. Seule la partie front est en ligne.",
 		techs: ["React", "TypeScript", "Express", "MySQL"],
-		link: "https://car-finder-with-just-front.vercel.app/",
+		link: {
+			label: "Voir le site",
+			url: "https://car-finder-with-just-front.vercel.app/",
+		},
 	},
 	{
 		image: solarSystem,
 		title: "Système solaire",
 		description: "Visualisation du système solaire dans le navigateur.",
 		techs: ["React", "TypeScript"],
-		link: "https://cedricrighi.github.io/solar-system/",
+		link: {
+			label: "Voir le site",
+			url: "https://cedricrighi.github.io/solar-system/",
+		},
 	},
 ];
 
@@ -83,19 +93,19 @@ export default function Projects() {
 								</div>
 								{project.link && (
 									<a
-										href={project.link}
+										href={project.link.url}
 										rel="noreferrer noopener"
 										target="_blank"
 										style={{ color: theme ? "#005ab4" : "#7cc0ff" }}
 									>
-										Voir le projet{" "}
+										{project.link.label}{" "}
 										<svg
 											className="external-link-icon"
 											viewBox="0 0 14 14"
 											fill="none"
 											xmlns="http://www.w3.org/2000/svg"
 										>
-											<title>external link icon</title>
+											<title>S'ouvre dans un nouvel onglet</title>
 											<path
 												d="M11 7.66667V11.6667C11 12.0203 10.8595 12.3594 10.6095 12.6095C10.3594 12.8595 10.0203 13 9.66667 13H2.33333C1.97971 13 1.64057 12.8595 1.39052 12.6095C1.14048 12.3594 1 12.0203 1 11.6667V4.33333C1 3.97971 1.14048 3.64057 1.39052 3.39052C1.64057 3.14048 1.97971 3 2.33333 3H6.33333M9 1H13M13 1V5M13 1L5.66667 8.33333"
 												stroke="currentColor"
