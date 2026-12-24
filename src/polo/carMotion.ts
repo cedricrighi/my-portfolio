@@ -1,7 +1,9 @@
 // Portage TypeScript de CarMotion.swift (Desktop Polo) :
 // deux reprises, croisière, freinage, demi-tour, et caisse qui suit la charge.
 
-const POINTS_PER_SECOND = 120;
+// Allure de balade : la vitesse suit la taille de la voiture (environ 55 px/s sur
+// ordinateur, 44 sur téléphone), contre 120 px/s dans l'app de bureau.
+const CAR_WIDTHS_PER_SECOND = 0.42;
 const TURNAROUND_PAUSE = 0.4;
 
 export interface CarState {
@@ -26,7 +28,7 @@ export function createCarMotion(
 	const distance = trackWidth - carWidth;
 	if (distance <= 0) return null;
 
-	const travel = distance / POINTS_PER_SECOND;
+	const travel = distance / (carWidth * CAR_WIDTHS_PER_SECOND);
 	const launch = Math.min(1.35, travel * 0.6);
 	const brakeDuration = Math.min(1, travel * 0.5);
 	const moving = travel + (launch + brakeDuration) / 2;
